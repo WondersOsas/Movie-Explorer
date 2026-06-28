@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Discover your next favorite movie</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <header>
+
+         <h1>🎬 CineVerse</h1>
+
+             <p>
+                 Search thousands of movies, discover details,
+                 and save your favourites.
+             </p>
+
+     </header>
+
+    <!-- Search Section -->
+    <section class="search-section">
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Enter a movie name..."
+        >
+
+        <button id="searchBtn">
+            Search
+        </button>
+
+    </section>
+
+    <!-- Loading Spinner -->
+    <div id="loading" class="hidden">
+        <div class="spinner"></div>
+        <p>Searching...</p>
+    </div>
+
+    <!-- Message Area -->
+    <div id="message"></div>
+
+    <section class="favorites-section">
+        <h2>Saved Favorites</h2>
+        <div id="favoritesContainer">
+            <p>No favourite movies yet.</p>
+        </div>
+    </section>
+
+    <section class="seen-section">
+        <h2>Recently Seen</h2>
+        <div id="seenGrid" class="seen-grid"></div>
+    </section>
+
+    <!-- Movie Results -->
+    <section id="movieContainer">
+        <!-- Movies will appear here -->
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>Built with HTML, CSS, JavaScript & OMDb API.</p>
+    </footer>
+
+  <!-- Movie Details Modal -->
+
+    <div id="movieModal" class="modal hidden">
+
+       <div class="modal-content">
+
+         <span class="close-btn">&times;</span>
+
+         <img id="modalPoster" src="" alt="Movie Poster">
+
+         <div class="modal-details">
+
+              <h2 id="modalTitle"></h2>
+
+                 <p><strong>⭐ IMDb Rating:</strong> <span id="modalRating"></span></p>
+
+                 <p><strong>🎭 Genre:</strong> <span id="modalGenre"></span></p>
+
+                 <p><strong>📅 Released:</strong> <span id="modalReleased"></span></p>
+
+                 <p><strong>⏱ Runtime:</strong> <span id="modalRuntime"></span></p>
+
+                 <p><strong>🎬 Director:</strong> <span id="modalDirector"></span></p>
+
+                 <p><strong>👥 Actors:</strong> <span id="modalActors"></span></p>
+
+                 <p><strong>🌍 Language:</strong> <span id="modalLanguage"></span></p>
+
+                 <p><strong>📖 Plot:</strong></p>
+
+                 <p id="modalPlot"></p>
+
+        </div>
+
+    </div>
+
+</div>
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
