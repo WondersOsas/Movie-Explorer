@@ -6,7 +6,7 @@
 // ======================
 // OMDb API Key
 // ======================
-const API_KEY = "PASTE_YOUR_API_KEY_HERE";
+const API_KEY = "d47dde9";
 
 // ======================
 // HTML Elements
